@@ -1,5 +1,7 @@
 Welcome to Sofia's python coding wiki!
 
+We use PyGame for our games: [PyGame on GitHub](https://github.com/pygame/pygame)
+
 
 | Screenshot | Description |
 |------|------|
